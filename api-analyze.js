@@ -14,7 +14,7 @@ export default async function handler(req, res) {
 
   const apiKey = process.env.ANTHROPIC_API_KEY;
   if (!apiKey) {
-    return res.status(500).json({ error: { message: "ANTHROPIC_API_KEY tanımlı değil" } });
+    return res.status(500).json({ error: { message: "sb_publishable_7i2SGoKC1po9lfCuZKiYGA_SbmqFPaY" } });
   }
 
   try {
