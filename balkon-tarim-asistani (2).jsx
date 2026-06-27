@@ -470,4 +470,3 @@ export default function App(){
       <BottomNav tab={tab} setTab={setTab} unread={needsWaterCount}/>
     </div>
   );
-}
